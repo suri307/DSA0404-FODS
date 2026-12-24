@@ -1,0 +1,1 @@
+Average sale price of houses with more than 4 bedrooms: 500000.0
